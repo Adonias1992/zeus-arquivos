@@ -1,1 +1,1 @@
-{"version": "1.2.1", "apk": "https://adonias1992.github.io/zeus-arquivos/ZeusArquivos.apk?v=1.2.1", "sha256": "746d6e2fb5ebf4f5bedbab1835f74be28dd20ad1ee5ca2d294696f5842fb9bdb", "notes": "Novo: Duplicados — acha cópias idênticas, mostra quanto dá pra liberar e apaga as cópias pra lixeira (celular e PC)"}
+{"version": "1.2.2", "apk": "https://adonias1992.github.io/zeus-arquivos/ZeusArquivos.apk?v=1.2.2", "sha256": "357b988cc84239f8d1bcd09284734ad81e775b5ce1225f80653a0f786106244c", "notes": "Removido: Duplicados — a opção saiu do celular e do PC (ela travava o aparelho)"}
