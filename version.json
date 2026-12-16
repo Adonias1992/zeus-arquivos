@@ -1,1 +1,1 @@
-{"version": "1.1.4", "apk": "https://adonias1992.github.io/zeus-arquivos/ZeusArquivos.apk?v=1.1.4", "sha256": "e9d900f04b61baa2b472d9a4fc8736715bad856c0bfdf1a88e160760bbbe975a", "notes": "PC: arraste e solte arquivos para enviar ao celular, com progresso por arquivo"}
+{"version": "1.1.5", "apk": "https://adonias1992.github.io/zeus-arquivos/ZeusArquivos.apk?v=1.1.5", "sha256": "2bc5076ca38859514b81b26504cb3e53d8edef819bebff800d0f484c86e1ecb6", "notes": "Correção: arquivo enviado pelo PC agora aparece no celular (scan de mídia + destino mostrado)"}
